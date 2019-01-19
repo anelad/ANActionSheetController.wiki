@@ -37,7 +37,7 @@ myActionSheet.appearence.shadowRadius = 30
 // and more
 ```
 
-When your app will have many action sheets, customizing them one by one is not a good idea. To solve this problem, you can create a static  I recommend you to implement it as a computed variable in an extension of `ANActionSheetAppearence`.
+When your app will have many action sheets, customizing them one by one is not a good idea. To solve this problem; I recommend you to implement it as a static computed `ANActionSheetAppearence` variable in an extension of `ANActionSheetAppearence`.
 
 ```swift
 
