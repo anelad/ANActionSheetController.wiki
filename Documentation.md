@@ -108,3 +108,19 @@ myActionSheet.addAction(deleteAction)
 
 ...
 ```
+
+# Cancel Action
+
+You might need a cancel button on your action sheet. Its requirement is optional.
+
+```swfit
+myActionSheet.setCancelAction(title: "Cancel Button")
+```
+
+# Extra Information
+
+- On iPad, the action sheet width will be 1/2 of the screen width. On iPhone, the action sheet width will be 9/10 of the screen width on portrait and 7/10 on landscape.
+
+- If the height of the action sheet is greater than the screen -generally occurs on landscape oriented iPhone screen- UIScrollView will be activated. I do not think that this is the best approach, but I have no other ideas yet. Please contribute if you have better options.
+
+- Due to view hierarchy; background and separator colors yo set may not look like as expected when you use transparent backgrounds and/or separators.
