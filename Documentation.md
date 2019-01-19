@@ -1,5 +1,3 @@
-Welcome to the ANActionSheetController wiki!
-
 # Creating ANActionSheetController
 
 ANActionSheetController works same as UIAlertController. Just initialize it and present.
